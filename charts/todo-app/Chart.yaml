@@ -1,0 +1,6 @@
+apiVersion: v2
+name: todo-app
+description: getting-started-todo-app-claude-agent (FastAPI + SQLite + Google ADK) — dev · stg · prod 공통 차트
+type: application
+version: 0.13.0       # 0.<N>.0, N = 학번 끝 2자리(13)
+appVersion: "final-20223513"
