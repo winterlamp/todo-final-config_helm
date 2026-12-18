@@ -6,4 +6,4 @@ cleanup:
 
 image:
   repository: asia-northeast3-docker.pkg.dev/project1-516705/jungguen-repo/todo-gemini-agent-final
-  tag: "final-20223513@sha256:957871d7a1bdb0f72624c8cf3534a5bcfe94f145c8163943cc150fbf3e9deef7"
+  tag: "8b6e6f2f51c4f2fa5672311c5a008636e7bd6644@sha256:583f946ae2d29346dcdacdfb620e6d0c20b539d77156bb30cec5fba7616a8924"
